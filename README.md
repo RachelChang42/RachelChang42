@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi :) 
+# I'm Jinghan Chang. You can reach me by rachel.chang@mail.nankai.edu.cn
 
 <!--
 **RachelChang42/RachelChang42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
